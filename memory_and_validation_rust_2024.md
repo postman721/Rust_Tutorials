@@ -21,7 +21,7 @@ Valgrind includes Memcheck, Massif and `ms_print`. The `time` package supplies `
 sudo apt-get install rustc cargo rustfmt rust-clippy llvm-19 rust-all
 ```
 
-This provides the compiler, Cargo, formatter, linter and LLVM tools for pages 2–6. Debian’s Rust 1.85.1 uses LLVM 19. Check `rustc -Vv` before pairing another compiler with these tools.
+This provides the compiler, Cargo, formatter, linter and LLVM tools. Debian’s Rust 1.85.1 uses LLVM 19. Check `rustc -Vv` before pairing another compiler with these tools.
 
 ### 2B. Alternatively, use rustup for stable and nightly
 
@@ -35,7 +35,7 @@ rustup toolchain install nightly --profile minimal \
   --component miri,rust-src,llvm-tools-preview --no-self-update
 ```
 
-If rustup already manages your tools, skip its apt-get line. Repeat both exports in new shells. Page 7 installs the additional Cargo tools as your regular user.
+If rustup already manages your tools, skip its apt-get line. Repeat both exports in new shells.
 
 > Do not combine 2A and 2B. Debian’s rustup package conflicts with its rustc, Cargo, rustfmt and Clippy packages. If APT proposes removing tools you need, cancel and use a separate environment.
 
@@ -104,7 +104,7 @@ cargo test --locked --lib
 cargo test --locked --doc
 ```
 
-Expect two unit tests and one documentation test to pass. In an existing project, keep its lockfile. Start with the Cargo checks on page 3 and substitute your own test names and binaries.
+Expect two unit tests and one documentation test to pass. In an existing project, keep its lockfile. Start with the Cargo checks and substitute your own test names and binaries.
 
 ---
 
