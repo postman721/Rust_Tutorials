@@ -271,7 +271,7 @@ References · [Massif](https://valgrind.org/docs/manual/ms-manual.html) · [Hype
 
 ## Measure test coverage with Debian LLVM
 
-Use this page for option A. Option B uses the Cargo commands on page 7. Both approaches measure which lines ran during the unit tests. The example uses a standalone library with no dependencies.
+Use this for option A. Option B uses the Cargo commands. Both approaches measure which lines ran during the unit tests. The example uses a standalone library with no dependencies.
 
 ### 1. Check the LLVM versions
 
@@ -355,7 +355,7 @@ RUSTFLAGS="-Zsanitizer=address" cargo +nightly test \
 
 Look for invalid memory accesses such as use after free. Save the first report and the input. This command instruments the test build and uses the prebuilt standard library.
 
-> If LeakSanitizer explicitly reports blocked process tracing, prefix the affected command with `ASAN_OPTIONS=detect_leaks=0`. That run checks invalid accesses only. Keep the separate Memcheck leak test on page 4 and leave leak detection enabled on unrestricted hosts.
+> If LeakSanitizer explicitly reports blocked process tracing, prefix the affected command with `ASAN_OPTIONS=detect_leaks=0`. That run checks invalid accesses only. Keep the separate Memcheck leak test and leave leak detection enabled on unrestricted hosts.
 
 ### 4. Check coverage through Cargo
 
@@ -373,7 +373,7 @@ References · [Miri](https://github.com/rust-lang/miri) · [Rust sanitizers](htt
 
 ## Fuzz the library and replay inputs
 
-Use option B and install cargo-fuzz on page 7 first. The target compares the example function with an independent calculation. Splitting on line feeds produces one more segment than the number of separators, including for empty input.
+Use option B and install cargo-fuzz first. The target compares the example function with an independent calculation. Splitting on line feeds produces one more segment than the number of separators, including for empty input.
 
 ### 1. Initialize a target in the new example only
 
