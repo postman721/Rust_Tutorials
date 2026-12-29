@@ -221,7 +221,7 @@ Reference · [Valgrind Memcheck manual](https://valgrind.org/docs/manual/mc-manu
 
 ## Measure peak memory and speed
 
-Run these commands after the release build on page 3. Use a quiet machine. Always check that both versions produce the same result before comparing their performance.
+Run these commands after the release build. Use a quiet machine. Always check that both versions produce the same result before comparing their performance.
 
 ### 1. Record peak resident memory
 
