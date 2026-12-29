@@ -221,7 +221,7 @@ Reference · [Valgrind Memcheck manual](https://valgrind.org/docs/manual/mc-manu
 
 ## Measure peak memory and speed
 
-Run these commands after the release build. Use a quiet machine. Always check that both versions produce the same result before comparing their performance.
+Run these commands after the release build. 
 
 ### 1. Record peak resident memory
 
@@ -323,7 +323,7 @@ References · [Rust coverage instrumentation](https://doc.rust-lang.org/rustc/in
 
 ## Run the optional nightly checks
 
-Use installation B from page 1. Debian stable supplies rustup. Rustup downloads Miri, Rust sources and the LLVM component. Cargo installs the two additional tools from crates.io. The first run needs network access.
+Use installation B. Debian stable supplies rustup. Rustup downloads Miri, Rust sources and the LLVM component. Cargo installs the two additional tools from crates.io. The first run needs network access.
 
 ### 1. Prepare the user tools
 
